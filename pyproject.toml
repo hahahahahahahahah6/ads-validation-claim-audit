@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ads-validation-claim-audit"
+version = "0.1.0"
+description = "Offline audit of documented ads-identifier claims"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[project.scripts]
+ads-validation-claim-audit = "ads_validation_claim_audit.audit:main"
+
+[tool.setuptools.packages.find]
+include = ["ads_validation_claim_audit*"]
